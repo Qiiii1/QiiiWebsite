@@ -639,6 +639,7 @@ for (const token of requiredDesktopThemeStyles) {
 const requiredAboutPictureLayoutStyles = [
   ".photo-gallery",
   "--photo-gap: 8px;",
+  "--photo-gap: 4px;",
   "max-width: none;",
   "gap: var(--photo-gap);",
   "grid-template-columns: repeat(12, minmax(0, 1fr));",

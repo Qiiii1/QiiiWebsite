@@ -130,6 +130,10 @@
     margin-bottom: 24px;
   }
 
+  .photo-gallery {
+    --photo-gap: 4px;
+  }
+
   .photo-panorama,
   .photo-lead,
   .photo-wide {
