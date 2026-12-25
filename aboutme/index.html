@@ -19,7 +19,7 @@
     <link rel="preload" href="../assets/fonts/qiiii-matrix-letters.woff2?v=2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../styles/base.css?v=20261115-matrix-weight">
     <link rel="stylesheet" href="../styles/layout.css?v=20261115-matrix-weight">
-    <link rel="stylesheet" href="../styles/aboutme.css?v=20261115-gallery-layout">
+    <link rel="stylesheet" href="../styles/aboutme.css?v=202612-gallery-hk">
   </head>
   <body>
     <header class="site-header">
@@ -68,25 +68,51 @@
           <p class="section-kicker matrix-label reveal">About Me</p>
           <h1 class="editorial-title reveal">Designer, developer, and explorer.</h1>
           <section class="photo-gallery" aria-label="Photography">
+            <picture class="responsive-image photo-panorama">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-ferry-480.webp 480w, ../assets/images/optimized/aboutme/hk-ferry-960.webp 960w, ../assets/images/optimized/aboutme/hk-ferry-1440.webp 1440w, ../assets/images/optimized/aboutme/hk-ferry-1920.webp 1920w" sizes="(max-width: 720px) calc(100vw - 16px), calc(75vw - 14px)">
+              <img src="../assets/images/optimized/aboutme/hk-ferry-960.jpg" alt="天星小轮驶过维多利亚港，背后是尖沙咀天际线" width="960" height="640" decoding="async" fetchpriority="high">
+            </picture>
+            <picture class="responsive-image photo-snapshot">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-percussion-480.webp 480w, ../assets/images/optimized/aboutme/hk-percussion-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+              <img src="../assets/images/optimized/aboutme/hk-percussion-960.jpg" alt="码头边的街头艺人用瓶罐演奏打击乐" width="960" height="640" decoding="async" loading="lazy">
+            </picture>
+            <picture class="responsive-image photo-snapshot photo-snapshot-right">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-shopfronts-480.webp 480w, ../assets/images/optimized/aboutme/hk-shopfronts-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+              <img src="../assets/images/optimized/aboutme/hk-shopfronts-960.jpg" alt="行人走过广东道阳光下的老店铺" width="960" height="640" decoding="async" loading="lazy">
+            </picture>
+
+            <picture class="responsive-image photo-tall">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-hollywood-road-480.webp 480w, ../assets/images/optimized/aboutme/hk-hollywood-road-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(33.333vw - 11px)">
+              <img src="../assets/images/optimized/aboutme/hk-hollywood-road-960.jpg" alt="天桥下的荷李活道路牌与黄色路面标线" width="960" height="1440" decoding="async" loading="lazy">
+            </picture>
+            <picture class="responsive-image photo-tall photo-tall-focus">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-taxis-480.webp 480w, ../assets/images/optimized/aboutme/hk-taxis-960.webp 960w, ../assets/images/optimized/aboutme/hk-taxis-1440.webp 1440w" sizes="(max-width: 720px) calc(66.667vw - 13px), calc(33.333vw - 11px)">
+              <img src="../assets/images/optimized/aboutme/hk-taxis-960.jpg" alt="中环高楼和节日灯饰下的红色的士" width="960" height="1440" decoding="async" loading="lazy">
+            </picture>
+            <picture class="responsive-image photo-tall">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-crossing-480.webp 480w, ../assets/images/optimized/aboutme/hk-crossing-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(33.333vw - 11px)">
+              <img src="../assets/images/optimized/aboutme/hk-crossing-960.jpg" alt="德辅道中电车轨道旁等候过街的人群" width="960" height="1440" decoding="async" loading="lazy">
+            </picture>
+
             <picture class="responsive-image photo-lead">
               <source type="image/webp" srcset="../assets/images/optimized/aboutme/Scene2-480.webp 480w, ../assets/images/optimized/aboutme/Scene2-800.webp 800w, ../assets/images/optimized/aboutme/Scene2-960.webp 960w, ../assets/images/optimized/aboutme/Scene2-1440.webp 1440w" sizes="(max-width: 720px) calc(100vw - 16px), calc(66.667vw - 13px)">
               <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Scene2-480.jpg 480w, ../assets/images/optimized/aboutme/Scene2-800.jpg 800w, ../assets/images/optimized/aboutme/Scene2-960.jpg 960w, ../assets/images/optimized/aboutme/Scene2-1440.jpg 1440w" sizes="(max-width: 720px) calc(100vw - 16px), calc(66.667vw - 13px)">
-              <img src="../assets/images/optimized/aboutme/Scene2-1440.jpg" alt="Red-roofed buildings overlooking a city" width="5184" height="3456" decoding="async" fetchpriority="high">
+              <img src="../assets/images/optimized/aboutme/Scene2-1440.jpg" alt="Red-roofed buildings overlooking a city" width="5184" height="3456" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-overlook-480.webp 480w, ../assets/images/optimized/aboutme/coast-overlook-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-overlook-480.webp 480w, ../assets/images/optimized/aboutme/coast-overlook-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/coast-overlook-960.jpg" alt="海浪沿着海岸线退去，近处是滨海步道" width="960" height="1440" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-pine-trail-480.webp 480w, ../assets/images/optimized/aboutme/coast-pine-trail-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-pine-trail-480.webp 480w, ../assets/images/optimized/aboutme/coast-pine-trail-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/coast-pine-trail-960.jpg" alt="穿过松林通往海边的石径" width="960" height="1280" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-breakers-480.webp 480w, ../assets/images/optimized/aboutme/coast-breakers-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/coast-breakers-480.webp 480w, ../assets/images/optimized/aboutme/coast-breakers-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/coast-breakers-960.jpg" alt="海浪拍打金色礁石" width="960" height="1440" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-short">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/august-0486-480.webp 480w, ../assets/images/optimized/aboutme/august-0486-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-square">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/august-0486-480.webp 480w, ../assets/images/optimized/aboutme/august-0486-960.webp 960w" sizes="(max-width: 720px) calc(100vw - 16px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/august-0486-960.jpg" alt="阴天的码头，白色顶棚与远处的跨海大桥" width="960" height="1280" decoding="async" loading="lazy">
             </picture>
 
@@ -134,31 +160,46 @@
               <img src="../assets/images/optimized/aboutme/Scene5-1440.jpg" alt="Scene" width="5184" height="3456" decoding="async" loading="lazy">
             </picture>
 
-            <picture class="responsive-image photo-portrait">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal5-480.webp 480w, ../assets/images/optimized/aboutme/Personal5-800.webp 800w, ../assets/images/optimized/aboutme/Personal5-960.webp 960w, ../assets/images/optimized/aboutme/Personal5-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
-              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal5-480.jpg 480w, ../assets/images/optimized/aboutme/Personal5-800.jpg 800w, ../assets/images/optimized/aboutme/Personal5-960.jpg 960w, ../assets/images/optimized/aboutme/Personal5-1440.jpg 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+            <div class="photo-triptych photo-triptych-tall">
+              <picture class="responsive-image">
+                <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-skyline-480.webp 480w, ../assets/images/optimized/aboutme/hk-skyline-960.webp 960w, ../assets/images/optimized/aboutme/hk-skyline-1440.webp 1440w, ../assets/images/optimized/aboutme/hk-skyline-1920.webp 1920w" sizes="(max-width: 720px) calc(100vw - 16px), calc(75vw - 14px)">
+                <img src="../assets/images/optimized/aboutme/hk-skyline-960.jpg" alt="从山顶俯瞰夜色中的维多利亚港" width="960" height="720" decoding="async" loading="lazy">
+              </picture>
+              <picture class="responsive-image">
+                <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-escalator-480.webp 480w, ../assets/images/optimized/aboutme/hk-escalator-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+                <img src="../assets/images/optimized/aboutme/hk-escalator-960.jpg" alt="节日花环环绕的扶梯与交错的黄色墙面" width="960" height="1440" decoding="async" loading="lazy">
+              </picture>
+              <picture class="responsive-image">
+                <source type="image/webp" srcset="../assets/images/optimized/aboutme/hk-lamps-480.webp 480w, ../assets/images/optimized/aboutme/hk-lamps-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+                <img src="../assets/images/optimized/aboutme/hk-lamps-960.jpg" alt="暖色台灯照亮地毯上的音箱" width="960" height="1440" decoding="async" loading="lazy">
+              </picture>
+            </div>
+
+            <picture class="responsive-image photo-tall photo-tall-focus">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal5-480.webp 480w, ../assets/images/optimized/aboutme/Personal5-800.webp 800w, ../assets/images/optimized/aboutme/Personal5-960.webp 960w, ../assets/images/optimized/aboutme/Personal5-1440.webp 1440w" sizes="(max-width: 720px) calc(66.667vw - 13px), calc(33.333vw - 11px)">
+              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal5-480.jpg 480w, ../assets/images/optimized/aboutme/Personal5-800.jpg 800w, ../assets/images/optimized/aboutme/Personal5-960.jpg 960w, ../assets/images/optimized/aboutme/Personal5-1440.jpg 1440w" sizes="(max-width: 720px) calc(66.667vw - 13px), calc(33.333vw - 11px)">
               <img src="../assets/images/optimized/aboutme/Personal5-1440.jpg" alt="Personal" width="2666" height="3554" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-portrait">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Scene16-480.webp 480w, ../assets/images/optimized/aboutme/Scene16-800.webp 800w, ../assets/images/optimized/aboutme/Scene16-960.webp 960w, ../assets/images/optimized/aboutme/Scene16-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
-              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Scene16-480.jpg 480w, ../assets/images/optimized/aboutme/Scene16-800.jpg 800w, ../assets/images/optimized/aboutme/Scene16-960.jpg 960w, ../assets/images/optimized/aboutme/Scene16-1440.jpg 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+            <picture class="responsive-image photo-tall">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Scene16-480.webp 480w, ../assets/images/optimized/aboutme/Scene16-800.webp 800w, ../assets/images/optimized/aboutme/Scene16-960.webp 960w, ../assets/images/optimized/aboutme/Scene16-1440.webp 1440w" sizes="calc(33.333vw - 11px)">
+              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Scene16-480.jpg 480w, ../assets/images/optimized/aboutme/Scene16-800.jpg 800w, ../assets/images/optimized/aboutme/Scene16-960.jpg 960w, ../assets/images/optimized/aboutme/Scene16-1440.jpg 1440w" sizes="calc(33.333vw - 11px)">
               <img src="../assets/images/optimized/aboutme/Scene16-1440.jpg" alt="Scene" width="5304" height="7952" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-portrait">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal4-480.webp 480w, ../assets/images/optimized/aboutme/Personal4-800.webp 800w, ../assets/images/optimized/aboutme/Personal4-960.webp 960w, ../assets/images/optimized/aboutme/Personal4-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
-              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal4-480.jpg 480w, ../assets/images/optimized/aboutme/Personal4-800.jpg 800w, ../assets/images/optimized/aboutme/Personal4-960.jpg 960w, ../assets/images/optimized/aboutme/Personal4-1440.jpg 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
+            <picture class="responsive-image photo-tall">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal4-480.webp 480w, ../assets/images/optimized/aboutme/Personal4-800.webp 800w, ../assets/images/optimized/aboutme/Personal4-960.webp 960w, ../assets/images/optimized/aboutme/Personal4-1440.webp 1440w" sizes="calc(33.333vw - 11px)">
+              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal4-480.jpg 480w, ../assets/images/optimized/aboutme/Personal4-800.jpg 800w, ../assets/images/optimized/aboutme/Personal4-960.jpg 960w, ../assets/images/optimized/aboutme/Personal4-1440.jpg 1440w" sizes="calc(33.333vw - 11px)">
               <img src="../assets/images/optimized/aboutme/Personal4-1440.jpg" alt="Personal" width="1536" height="2049" decoding="async" loading="lazy">
+            </picture>
+
+            <picture class="responsive-image photo-featured-portrait">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal7-480.webp 480w, ../assets/images/optimized/aboutme/Personal7-800.webp 800w, ../assets/images/optimized/aboutme/Personal7-960.webp 960w, ../assets/images/optimized/aboutme/Personal7-1440.webp 1440w" sizes="(max-width: 720px) calc(100vw - 16px), calc(50vw - 12px)">
+              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal7-480.jpg 480w, ../assets/images/optimized/aboutme/Personal7-800.jpg 800w, ../assets/images/optimized/aboutme/Personal7-960.jpg 960w, ../assets/images/optimized/aboutme/Personal7-1440.jpg 1440w" sizes="(max-width: 720px) calc(100vw - 16px), calc(50vw - 12px)">
+              <img src="../assets/images/optimized/aboutme/Personal7-1440.jpg" alt="Personal" width="5304" height="7952" decoding="async" loading="lazy">
             </picture>
             <picture class="responsive-image photo-portrait">
               <source type="image/webp" srcset="../assets/images/optimized/aboutme/Scene1-480.webp 480w, ../assets/images/optimized/aboutme/Scene1-800.webp 800w, ../assets/images/optimized/aboutme/Scene1-960.webp 960w, ../assets/images/optimized/aboutme/Scene1-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
               <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Scene1-480.jpg 480w, ../assets/images/optimized/aboutme/Scene1-800.jpg 800w, ../assets/images/optimized/aboutme/Scene1-960.jpg 960w, ../assets/images/optimized/aboutme/Scene1-1440.jpg 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
               <img src="../assets/images/optimized/aboutme/Scene1-1440.jpg" alt="Scene" width="3156" height="5612" decoding="async" loading="lazy">
-            </picture>
-
-            <picture class="responsive-image photo-portrait">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/Personal7-480.webp 480w, ../assets/images/optimized/aboutme/Personal7-800.webp 800w, ../assets/images/optimized/aboutme/Personal7-960.webp 960w, ../assets/images/optimized/aboutme/Personal7-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
-              <source type="image/jpeg" srcset="../assets/images/optimized/aboutme/Personal7-480.jpg 480w, ../assets/images/optimized/aboutme/Personal7-800.jpg 800w, ../assets/images/optimized/aboutme/Personal7-960.jpg 960w, ../assets/images/optimized/aboutme/Personal7-1440.jpg 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
-              <img src="../assets/images/optimized/aboutme/Personal7-1440.jpg" alt="Personal" width="5304" height="7952" decoding="async" loading="lazy">
             </picture>
             <picture class="responsive-image photo-portrait">
               <source type="image/webp" srcset="../assets/images/optimized/aboutme/Scene17-480.webp 480w, ../assets/images/optimized/aboutme/Scene17-800.webp 800w, ../assets/images/optimized/aboutme/Scene17-960.webp 960w, ../assets/images/optimized/aboutme/Scene17-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 12px), calc(25vw - 10px)">
@@ -180,20 +221,20 @@
               <source type="image/webp" srcset="../assets/images/optimized/aboutme/photo-7781-480.webp 480w, ../assets/images/optimized/aboutme/photo-7781-960.webp 960w, ../assets/images/optimized/aboutme/photo-7781-1440.webp 1440w" sizes="(max-width: 720px) calc(100vw - 16px), calc(66.667vw - 13px)">
               <img src="../assets/images/optimized/aboutme/photo-7781-960.jpg" alt="云雾在层叠的山峰之间穿行" width="960" height="540" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/dining-room-480.webp 480w, ../assets/images/optimized/aboutme/dining-room-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/dining-room-480.webp 480w, ../assets/images/optimized/aboutme/dining-room-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/dining-room-960.jpg" alt="暖色灯光下的小餐厅，摆着红色椅子" width="960" height="1280" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/photo-1288-480.webp 480w, ../assets/images/optimized/aboutme/photo-1288-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/photo-1288-480.webp 480w, ../assets/images/optimized/aboutme/photo-1288-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/photo-1288-960.jpg" alt="阳光穿过树林，照在红砖楼旁" width="960" height="1280" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-tall">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/photo-0949-480.webp 480w, ../assets/images/optimized/aboutme/photo-0949-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-detail">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/photo-0949-480.webp 480w, ../assets/images/optimized/aboutme/photo-0949-960.webp 960w" sizes="(max-width: 720px) calc(33.333vw - 11px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/photo-0949-960.jpg" alt="木桌上的几杯饮品，背景是点缀彩灯的树" width="960" height="1280" decoding="async" loading="lazy">
             </picture>
-            <picture class="responsive-image photo-short">
-              <source type="image/webp" srcset="../assets/images/optimized/aboutme/night-facade-480.webp 480w, ../assets/images/optimized/aboutme/night-facade-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 12px), calc(33.333vw - 11px)">
+            <picture class="responsive-image photo-square">
+              <source type="image/webp" srcset="../assets/images/optimized/aboutme/night-facade-480.webp 480w, ../assets/images/optimized/aboutme/night-facade-960.webp 960w" sizes="(max-width: 720px) calc(100vw - 16px), calc(16.667vw - 9px)">
               <img src="../assets/images/optimized/aboutme/night-facade-960.jpg" alt="夜色中被灯光照亮的对称建筑立面" width="960" height="960" decoding="async" loading="lazy">
             </picture>
 

@@ -638,10 +638,13 @@ for (const token of requiredDesktopThemeStyles) {
 
 const requiredAboutPictureLayoutStyles = [
   ".photo-gallery",
+  "--photo-gap: 8px;",
   "max-width: none;",
   "gap: var(--photo-gap);",
   "grid-template-columns: repeat(12, minmax(0, 1fr));",
   "grid-template-columns: repeat(2, minmax(0, 1fr));",
+  ".photo-panorama",
+  ".photo-tall-focus",
 ];
 
 for (const token of requiredAboutPictureLayoutStyles) {
@@ -651,11 +654,13 @@ for (const token of requiredAboutPictureLayoutStyles) {
 const aboutHtml = await readFile("aboutme/index.html", "utf8");
 const gallerySources = [...aboutHtml.matchAll(/<img src="\.\.\/(assets\/images\/optimized\/aboutme\/[^"]+)"/g)]
   .map(([, src]) => src);
-assert(gallerySources.length === 33 && new Set(gallerySources).size === 33, "About gallery should show each photo once");
+assert(gallerySources.length === 42 && new Set(gallerySources).size === 42, "About gallery should show each photo once");
 const uploadedPhotos = [
   "august-0486", "august-0783", "august-0817", "coast-overlook",
   "coast-breakers", "coast-pine-trail", "coast-pine-shore", "coast-stone-steps",
   "photo-0949", "photo-1288", "photo-7781", "dining-room", "night-facade",
+  "hk-ferry", "hk-percussion", "hk-shopfronts", "hk-hollywood-road", "hk-taxis",
+  "hk-crossing", "hk-skyline", "hk-escalator", "hk-lamps",
 ];
 for (const name of uploadedPhotos) {
   const base = `assets/images/optimized/aboutme/${name}`;
@@ -664,7 +669,10 @@ for (const name of uploadedPhotos) {
     assert(existsSync(`${base}-${suffix}`), `About gallery asset is missing: ${base}-${suffix}`);
   }
 }
-assert(existsSync("assets/images/optimized/aboutme/photo-7781-1440.webp"), "Gallery lead should have a wide image variant");
+for (const variant of ["photo-7781-1440", "hk-taxis-1440", "hk-ferry-1920", "hk-skyline-1920"]) {
+  const path = `assets/images/optimized/aboutme/${variant}.webp`;
+  assert(existsSync(path) && aboutHtml.includes(path), `Gallery should offer a wide image variant: ${path}`);
+}
 
 const requiredCertificatePictureStyles = [
   ".portrait-card .responsive-image",
